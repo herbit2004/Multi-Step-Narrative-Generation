@@ -1,0 +1,7 @@
+# 基础依赖
+openai
+python-dotenv
+
+# LangChain 版本专用依赖
+langchain-core
+langchain-openai
